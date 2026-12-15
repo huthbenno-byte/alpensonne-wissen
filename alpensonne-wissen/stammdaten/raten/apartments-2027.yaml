@@ -1,0 +1,19 @@
+# Apartmentpreise 2027 – ganzjährig gleich, keine Saisontrennung
+# Preise in € pro Apartment und Nacht, room only (Frühstück zubuchbar)
+# Staffel nach Aufenthaltsdauer: ab 2 / ab 3 / ab 7 Nächten
+# Quelle: Benno, 15.12.2026 (für Angebot an Reiseveranstalter "der Tours")
+# status: bestaetigt
+
+"07 Apartment 1 Zimmer":
+  1_person:  { ab_2_naechte: 322, ab_3_naechte: 289, ab_7_naechte: 274 }
+  2_personen: { ab_2_naechte: 322, ab_3_naechte: 289, ab_7_naechte: 274 }
+
+"08 Apartment 1 Zimmer Maisonette":
+  status: offen   # Preise noch nicht geliefert
+
+"09 Apartment 2 Zimmer":
+  1_person:  { ab_2_naechte: 389, ab_3_naechte: 355, ab_7_naechte: 340 }
+  2_personen: { ab_2_naechte: 389, ab_3_naechte: 355, ab_7_naechte: 340 }
+  3_personen: { ab_2_naechte: 444, ab_3_naechte: 411, ab_7_naechte: 396 }
+  4_personen: { ab_2_naechte: 500, ab_3_naechte: 466, ab_7_naechte: 451 }
+  hinweis: Aufschlag 3./4. Person ca. 55–56 € pro Nacht, nicht 50 € wie in policies.yaml (kinder_zusatzpersonen) – klären
