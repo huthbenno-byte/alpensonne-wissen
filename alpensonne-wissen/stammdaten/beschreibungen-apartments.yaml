@@ -1,6 +1,6 @@
 # Beschreibungstexte Apartments (DE/EN) – Quelle: Benno, 16.12.2026
 # Tippfehler korrigiert ("Bedoom" -> "Bedroom", fehlende Satzpunkte)
-# Achtung: Text Maisonette nennt 75 m², kategorien.yaml 73 m² -> konflikt, Benno klärt
+# Größe Maisonette 75 m² bestätigt 16.12.2026
 
 "07 Apartment 1 Zimmer":
   name_en: Apartment 1-Bedroom
@@ -16,7 +16,7 @@
 
 "08 Apartment 1 Zimmer Maisonette":
   name_en: Maisonette Apartment 1-Bedroom
-  groesse_m2_im_text: 75   # konflikt mit kategorien.yaml (73)
+  groesse_m2_im_text: 75   # bestätigt
   de: >-
     Unser "Apartment 1 Zimmer Maisonette" erstreckt sich über 75 Quadratmeter und bietet Platz für bis zu
     vier Personen. Das besondere Highlight ist die charmante Maisonette mit Dachgiebel, die dem Apartment

@@ -83,7 +83,7 @@ apartments:   # Alpensonne Apartments, Haus A (Ludwig-Thoma-Str. 7a) und Haus B 
   - code: "08"
     name: 1-Zimmer-Maisonette
     ibelsa_name: "08 Apartment 1 Zimmer Maisonette"
-    groesse_m2: 73   # konflikt: Beschreibungstext (16.12.2026) nennt 75 m²
+    groesse_m2: 75   # bestätigt 16.12.2026 (vorher 73 laut Website)
     max_personen: 4   # alle 4 Plätze für jede Altersgruppe inkl. Erwachsene; laut DIRS21-Belegung, bestätigt 16.12.2026
     bad: Bad mit Regendusche/WC
     balkon: überdacht
