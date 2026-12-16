@@ -23,7 +23,7 @@ parken:
     text: Parkplatz am Haus 12 kostenlos; Tiefgaragenplatz nach Verfügbarkeit 10 € pro Tag
     status: website
   apartments:
-    text: Tiefgaragenplatz im Preis inklusive; Einfahrt nur mit vorab registriertem Kennzeichen (Erfassung beim Check-in)
+    text: 1 Tiefgaragenplatz pro Apartment im Preis inklusive; Einfahrt nur mit vorab registriertem Kennzeichen (Erfassung beim Check-in)
     einfahrt: Münchner Straße
     status: bestaetigt
   alpenueberquerung:

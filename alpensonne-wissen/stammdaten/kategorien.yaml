@@ -69,12 +69,13 @@ apartments:   # Alpensonne Apartments, Haus A (Ludwig-Thoma-Str. 7a) und Haus B 
     name: 1-Zimmer-Apartment
     ibelsa_name: "07 Apartment 1 Zimmer"
     groesse_m2: 65
-    max_personen: 2
+    max_personen: 2   # + zusätzlich 1 Kleinkind (0–2 Jahre) als 3. Person; laut DIRS21-Belegung, bestätigt 16.12.2026
+    belegung_detail: "Person 1–2: alle Altersgruppen; Person 3: nur Kinder 0–2"
     bad: Bad mit Regendusche/WC
     balkon: überdacht
     kueche: Komplette Küche (Kühlschrank, Backofen, Spülmaschine)
     aussicht: Bergblick oder Seeblick
-    merkmale: [Parkett, Fußbodenheizung, 2x Flat-TV, Tiefgaragenplatz inklusive]
+    merkmale: [Parkett, Fußbodenheizung, 2x Flat-TV, 1 Tiefgaragenplatz pro Apartment inklusive]
     kanaele_einschraenkung: auf Airbnb angeboten
     hinweis: Website-Karte nennt fälschlich "Maisonette" als Merkmal (bestätigt falsch)
     status: website
@@ -83,12 +84,12 @@ apartments:   # Alpensonne Apartments, Haus A (Ludwig-Thoma-Str. 7a) und Haus B 
     name: 1-Zimmer-Maisonette
     ibelsa_name: "08 Apartment 1 Zimmer Maisonette"
     groesse_m2: 73
-    max_personen: 4
+    max_personen: 4   # alle 4 Plätze für jede Altersgruppe inkl. Erwachsene; laut DIRS21-Belegung, bestätigt 16.12.2026
     bad: Bad mit Regendusche/WC
     balkon: überdacht
     kueche: Komplette Küche (Kühlschrank, Backofen, Spülmaschine)
     aussicht: Bergblick oder Seeblick
-    merkmale: [Maisonette, Parkett, Fußbodenheizung, 2x Flat-TV, Tiefgaragenplatz inklusive]
+    merkmale: [Maisonette, Parkett, Fußbodenheizung, 2x Flat-TV, 1 Tiefgaragenplatz pro Apartment inklusive]
     kanaele_einschraenkung: auf Airbnb angeboten
     status: website
 
@@ -102,6 +103,6 @@ apartments:   # Alpensonne Apartments, Haus A (Ludwig-Thoma-Str. 7a) und Haus B 
     balkon: überdacht
     kueche: Komplette Küche (Kühlschrank, Backofen, Spülmaschine)
     aussicht: Bergblick oder Seeblick
-    merkmale: [Parkett, Fußbodenheizung, 2x Flat-TV, Tiefgaragenplatz inklusive]
+    merkmale: [Parkett, Fußbodenheizung, 2x Flat-TV, 1 Tiefgaragenplatz pro Apartment inklusive]
     kanaele_einschraenkung: nicht auf Airbnb
     status: website
