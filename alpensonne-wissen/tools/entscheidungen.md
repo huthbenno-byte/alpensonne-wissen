@@ -11,3 +11,7 @@
 | 03.11.2026 | Rechte im Cockpit: Aktionen nur Owner/Editor ändern, Preis-Rätsel ab „kann nutzen“; Rezeption bekommt reinen Lesezugang | Rezeption soll nur sehen, nichts ändern (Benno) |
 | 2026-11-04 | Reporting-Dashboard: Umsatz-Kacheln (Gesamt/Hotel/Apartment) zeigen zusätzlich „Budget … · x %“. Budget liegt in `alpensonne-reporting/budget.json` (Monatswerte, tagesanteilig auf den Zeitraum gerechnet). | Plan/Ist auf einen Blick. Verglichen wird vorerst mit dem bestehenden Netto-Umsatz (inkl. Nebenleistungen), damit die mühsam abgestimmte Umsatzberechnung unangetastet bleibt. Logis-genauer Vergleich später. |
 | 09.11.2026 | Auslastungsbericht bekommt einen Tab auf Kategorieebene, Hotel und Apartments getrennt | Grundlage für die Renovierungsplanung (Benno) |
+| 11.11.2026 | Preis-Check: Apartment „OTA · nicht stornierbar“ = OTA-Rate −5 % (Kinderzuschlag ungekürzt) | Rate existiert nicht in ibelsa, sondern ist direkt in den OTAs als OTA −5 % angelegt |
+| 11.11.2026 | Preis-Check: Saisonkalender 2027 gilt bis März 2028 weiter | 2027er-Preise sind in ibelsa bis März 2028 verlängert (gleiche Preise) |
+| 11.11.2026 | Preis-Check: Apartment-Pakete Frühstück & Wellness (direkt + OTA) als eigene Kacheln | Neue Paketraten in ibelsa |
+| 11.11.2026 | Preis-Check: Max. Personen laut Stammdaten, 09 = 6 gesamt / max. 4 Erwachsene | Tool erlaubte zu hohe Belegungen |

@@ -18,3 +18,7 @@
 - [x] Kategorie-Tabs im Auslastungsbericht live (main, 09.11.2026). Benno prüft 12 Monate mit echten Daten
 - [x] Apartment-Zimmernummern im Reporting: 312 ergänzt (301–312, 401–412 = 24), Branch `claude/friendly-rubin-l7kgp1` (09.11.2026)
 - [x] `alpensonne-ankuenfte` geprüft: keine eigene Apartment-Liste, Zimmer/Kategorie kommen direkt aus ibelsa, 312 korrekt (09.11.2026)
+- [ ] Preis-Check nach Railway-Deploy: Paketraten werden gefunden? (kein Hinweis „In ibelsa nicht gefunden“)
+- [ ] Preis-Check: Storno/Kinderpreise der Pakete klären (aktuell: flexibel angenommen, Kinderzuschlag wie bei den anderen Raten)
+- [ ] Jan./Feb. 2028: ibelsa-Preise verlängern, danach Saisonkalender im Preis-Check prüfen (HS ab Karfreitag 14.04.2028)
+- [ ] Website: Startseite „2–6 Personen“ beim 2-Zimmer-Apartment gegen 4 Erw. + 2 Kinder prüfen
