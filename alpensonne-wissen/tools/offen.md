@@ -13,3 +13,5 @@
 - [x] Genius gilt nicht für Hotelzimmer (03.11.2026)
 - [ ] Genius Level-Rabatte (10/15 %) bestätigen
 - [ ] Bei allen Aktionen „So erkennt die Rezeption sie in ibelsa“ ergänzen
+- [ ] Später: Budget-Prozent auf Logis netto umstellen (Budget enthält nur Logis, Ist im Dashboard inkl. Nebenleistungen → Prozent derzeit zu hoch).
+- [ ] budget.json jährlich ergänzen (Budget 2028).

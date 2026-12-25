@@ -6,3 +6,4 @@
 - OTA-Raten sind Direktrate × 1,11 (aus Ratenmatrix 2027 abgeleitet).
 - Late Escape (20 %) und Genius (10 %) ergeben 28 %, nicht 30 %: Rabatte werden nacheinander abgezogen.
 - Paket muss nach Rabatt immer teurer sein als Standard. Deshalb höhere Rabatte aufs Paket (19 % / 25 %) nur zusammen mit dem höheren Paketpreis. Das Cockpit warnt, wenn das kippt.
+- Budget 2027 (Alpensonne_Budget_2027_einfach_v2.xlsx) ist reiner Logis-Netto-Umsatz. Gegen den Gesamtumsatz des Dashboards (inkl. Nebenleistungen) verglichen, sähe die Erfüllung um ca. 25–30 % zu gut aus.
