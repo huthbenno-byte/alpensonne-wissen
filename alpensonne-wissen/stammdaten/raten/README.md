@@ -38,3 +38,4 @@ Rabatte sind untereinander nicht kombinierbar, nur mit Genius (10–15 %, nur Ap
 - Apartment OTA NonRef: keine ibelsa-Rate, direkt in den OTAs als OTA-Rate −5 % angelegt
 - Preise 2027 in ibelsa bis März 2028 verlängert (gleiche Preise); Verlängerung 2028 im Jan./Feb. 2028
 - Schreibweise der Paketnamen diktiert – nach Deploy im Preis-Check gegen ibelsa prüfen
+- `apartments-2027.yaml`: Apartmentpreise 2027 direkt und OTA (07, 08, 09) aus der Ratenmatrix
