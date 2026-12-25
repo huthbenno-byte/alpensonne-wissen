@@ -7,3 +7,5 @@
 - Late Escape (20 %) und Genius (10 %) ergeben 28 %, nicht 30 %: Rabatte werden nacheinander abgezogen.
 - Paket muss nach Rabatt immer teurer sein als Standard. Deshalb höhere Rabatte aufs Paket (19 % / 25 %) nur zusammen mit dem höheren Paketpreis. Das Cockpit warnt, wenn das kippt.
 - Budget 2027 (Alpensonne_Budget_2027_einfach_v2.xlsx) ist reiner Logis-Netto-Umsatz. Gegen den Gesamtumsatz des Dashboards (inkl. Nebenleistungen) verglichen, sähe die Erfüllung um ca. 25–30 % zu gut aus.
+- ibelsa liefert keine feste Zuordnung Zimmernummer → Kategorie. Die belegte Kategorie wird aus der häufigsten Buchungskategorie je Zimmer abgeleitet. Daraus ergeben sich die Kategoriewechsel (gebucht ≠ belegt).
+- Reservierungs-API für lange Zeiträume immer monatsweise abfragen und über die Reservierungs-ID deduplizieren (der Auslastungsbericht fragte vorher in einem Stück ab).

@@ -8,3 +8,4 @@
 - [ ] Zeiträume 01.11.–24.12.2027 (NS) und 25.12.2027–03.01.2028 (HS) anlegen
 - [ ] Apartment-Raten auf LOS-only umstellen; 2-Nächte-Rate (+30 €) anlegen
 - [ ] Fr/Sa-Raten Junior Apartment und Apartment (06) in HHS eintragen; klären: +15 € oder +16/+10 €, auch NS?
+- [x] "Gäste max." in ibelsa höher als Stammdaten: bewusst so, ibelsa nicht führend, geklärt 09.11.2026 (siehe entscheidungen.md)

@@ -10,3 +10,4 @@
 | 02.11.2026 | Cockpit-Design an die Website angeglichen (Sonnengelb #F8AA2F, Gold, Sand, Braun, Seeblau, DM Sans) | Wiedererkennbar für das Team; Werte aus dem Elementor-Kit von alpensonnetegernsee.de |
 | 03.11.2026 | Rechte im Cockpit: Aktionen nur Owner/Editor ändern, Preis-Rätsel ab „kann nutzen“; Rezeption bekommt reinen Lesezugang | Rezeption soll nur sehen, nichts ändern (Benno) |
 | 2026-11-04 | Reporting-Dashboard: Umsatz-Kacheln (Gesamt/Hotel/Apartment) zeigen zusätzlich „Budget … · x %“. Budget liegt in `alpensonne-reporting/budget.json` (Monatswerte, tagesanteilig auf den Zeitraum gerechnet). | Plan/Ist auf einen Blick. Verglichen wird vorerst mit dem bestehenden Netto-Umsatz (inkl. Nebenleistungen), damit die mühsam abgestimmte Umsatzberechnung unangetastet bleibt. Logis-genauer Vergleich später. |
+| 09.11.2026 | Auslastungsbericht bekommt einen Tab auf Kategorieebene, Hotel und Apartments getrennt | Grundlage für die Renovierungsplanung (Benno) |
