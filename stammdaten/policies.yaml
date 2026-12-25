@@ -1,0 +1,80 @@
+# Hausregeln, Zeiten, Preise für Zusatzleistungen
+# status: bestaetigt | website | offen | konflikt
+# Stand: 2026-12-25
+
+zeiten:
+  check_in: "ab 15:00"
+  check_out: "bis 11:00"
+  rezeption: "07:00–20:00, danach telefonischer Notdienst"
+  status: website
+
+check_in_ort:
+  text: Auch Apartmentgäste checken an der Hotelrezeption ein (Freihausstraße 12–14)
+  status: bestaetigt
+
+hunde:
+  text: Auf Anfrage, 20 € pro Nacht und Hund (Hotel und Apartments gleich)
+  apartments: auf Anfrage   # Benno, 25.12.2026; ersetzt "keine Hunde in den Apartments" (Zimmerliste 01.11.2026)
+  hotel_erlaubt_in_zimmer: ["12", "13", "14", "203", "204", "205", "206", "207", "227"]   # Quelle: zimmer.yaml (01.11.2026)
+  #   04 Doppelzimmer Balkon: 12, 13, 14 | 02 Doppelzimmer Mini: 203–206 | 03 Doppelzimmer: 207, 227
+  nicht_erlaubt_in: ["01 Einzelzimmer Balkon", "05 Junior Apartment", "06 Apartment"]
+  mehrere_hunde: möglich, auf Anfrage
+  hoechstzahl: keine feste Höchstzahl je Kategorie
+  wording: "Hunde auf Anfrage, 20 € pro Nacht."
+  kommunikation: Mehrere Hunde und fehlende Höchstzahl nicht aktiv kommunizieren (Benno, 27.10.2026)
+  status: bestaetigt
+
+parken:
+  hotel:
+    text: Parkplatz am Haus 12 kostenlos; Tiefgaragenplatz nach Verfügbarkeit 10 € pro Tag
+    status: website
+  apartments:
+    text: 1 Tiefgaragenplatz pro Apartment im Preis inklusive; Einfahrt nur mit vorab registriertem Kennzeichen (Erfassung beim Check-in)
+    einfahrt: Münchner Straße
+    status: bestaetigt
+  alpenueberquerung:
+    text: Gesonderte Parkplätze außerhalb des Hotels
+    status: website
+
+kinder_zusatzpersonen:   # gilt gleich für Hotel und Apartments
+  regel: Aufpreise erst ab der 3. Person
+  keine_doppelten_kosten: Baby- und Zustellbett kosten NICHTS zusätzlich – der Personenpreis unten ist der gesamte Aufpreis. In Portalen Bettgebühren immer auf 0/inbegriffen (Benno, 25.12.2026)
+  betten_hotel: Baby- und Zustellbetten auf Anfrage, nur in Doppelzimmer Balkon, Junior Apartment und Apartment (Benno, 25.12.2026)
+  betten_apartments: Babybetten auf Anfrage
+  moeglich_je_zimmer: Zustellbett/Babybett nicht in jedem Zimmer – je Zimmer in zimmer.yaml (Felder zustellbett, babybett, max_personen, max_erwachsene)
+  zusatzperson_erwachsen: 50 € pro Nacht
+  kinder_zustellbett: { "0-2": 5, "3-5": 20, "6-15": 35, "16-17": 50 }   # 16-17 ergänzt 16.12.2026   # € pro Nacht, Alter in Jahren
+  status: bestaetigt
+
+stornobedingungen:   # laut AGB; gilt für alle flexiblen Raten (BAR), auf allen Kanälen gleich
+  regel_saison_hotel: Hauptsaison beginnt jedes Jahr zu Ostern (Freitag vor Ostersonntag) – AGB jährlich anpassen, deckungsgleich mit Preis-Saisons
+  apartments:
+    regel: ganzjährig kostenfrei bis 7 Tage vor Anreise, danach 90 % (keine Saisontrennung)
+  hotel_hauptsaison:
+    zeitraum: ["26.03.–31.10.", "25.12.–03.01."]   # 2027
+    kostenfrei_bis: 7 Tage vor Anreise
+    danach: 90 % des Übernachtungspreises (ab 6 Tage vor Anreise bis Anreise)
+  hotel_nebensaison:
+    zeitraum: ["04.01.–25.03.", "01.11.–24.12."]   # 2027
+    kostenfrei_bis: 3 Tage vor Anreise
+    danach: 90 % des Übernachtungspreises (ab 2 Tage vor Anreise bis Anreise)
+  nonref: Nicht stornierbar; buchbar nur ab 60 Tage vor Anreise
+  status: bestaetigt
+
+mindestaufenthalt:
+  hotel_website: 3 Nächte ab Mai 2027
+  apartments: 3 Nächte (Basis der Preisstaffel 2/3/7 Nächte – Klärung, ob 2 Nächte buchbar)
+  achtung: Zimmer 203–206 (02) und 210–213 (03) laut Zimmerliste "nur für kurzen Zeitraum (max. 1–2 Nächte)" – passt nicht zu 3 Nächten Mindestaufenthalt ab Mai 2027, Klärung offen
+  status: offen
+
+kurtaxe:   # pro Person und Nacht, wird vor Ort im Hotel bezahlt
+  "0-5_jahre": 0.00     # ibelsa-Artikel Kur5
+  "6-15_jahre": 1.50    # Kur15
+  "ab_16_jahre": 3.00   # Kur16
+  ota_ausweis: nein   # wird bei Booking.com & Co. nicht ausgewiesen
+  status: bestaetigt
+
+apartmentgaeste:   # bestätigt 16.12.2026 (Benno)
+  fruehstueck: nur auf Anfrage; Erwachsene 20 €, Kinder 13 € pro Person und Tag
+  wellness_schwimmbad: Alpenspa (Pool/Sauna) auf Anfrage gegen Aufpreis oder mit gebuchtem Paket; keinen Preis nennen (Benno, 25.12.2026)
+  status: bestaetigt
