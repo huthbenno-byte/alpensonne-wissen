@@ -1,0 +1,24 @@
+# Apartmentpreise 2027 – ganzjährig gleich, keine Saisontrennung (LOS-Matrix)
+# Quelle: "Alpensonne Ratenmatrix 2027", Blatt "Apartments 2027" (Benno, 16.12.2026)
+# Preise in € pro Apartment und Nacht, room only, Tiefgarage inklusive
+# Pflege: nur 3-Nächte-Basis direkt; 2 N. = Basis +30 €, 7 N. = Basis −15 €, je Person > 2: +50 €
+# OTA-Rate = Direktrate × 1,11 (daher +55,50 € je Person > 2 statt 50 €)
+# Für Reiseveranstalter (der Tours) gelten die OTA-Preise (Benno, 16.12.2026)
+# status: bestaetigt
+
+direkt:   # pax: [2 Nächte, 3 Nächte (Basis), 7 Nächte]
+  "07 Apartment 1 Zimmer":            { 1: [290, 260, 245], 2: [290, 260, 245] }
+  "08 Apartment 1 Zimmer Maisonette": { 1: [310, 280, 265], 2: [310, 280, 265], 3: [360, 330, 315], 4: [410, 380, 365] }
+  "09 Apartment 2 Zimmer":            { 1: [350, 320, 305], 2: [350, 320, 305], 3: [400, 370, 355], 4: [450, 420, 405], 5: [500, 470, 455], 6: [550, 520, 505] }
+
+ota:      # pax: [2 Nächte, 3 Nächte, 7 Nächte]
+  "07 Apartment 1 Zimmer":            { 1: [321.90, 288.60, 273.60], 2: [321.90, 288.60, 273.60] }
+  "08 Apartment 1 Zimmer Maisonette": { 1: [344.10, 310.80, 295.80], 2: [344.10, 310.80, 295.80], 3: [399.60, 366.30, 351.30], 4: [455.10, 421.80, 406.80] }
+  "09 Apartment 2 Zimmer":            { 1: [388.50, 355.20, 340.20], 2: [388.50, 355.20, 340.20], 3: [444.00, 410.70, 395.70], 4: [499.50, 466.20, 451.20], 5: [555.00, 521.70, 506.70], 6: [610.50, 577.20, 562.20] }
+
+hinweise:
+  - Matrix enthält für 07 auch 3/4 Pax – laut DIRS21-Belegung ist 07 aber nur 2 Pers. + 1 Kleinkind (0–2) belegbar
+  - Matrix enthält für 09 bis 6 Pax – max. Belegung 09 noch offen (kategorien.yaml)
+  - NonRef (−5 %) und Paket Frühstück & Wellness (nur Nebensaison) siehe Ratenmatrix
+  - ibelsa-OTA-Raten (2 N. / ab 3 N. / ab 7 N.) sind auf volle Euro gerundet hinterlegt, z. B. 08: 344/311/296 (1–2 P.), 400/366/351 (3 P.), 455/422/407 (4 P.) – geprüft 16.12.2026
+  - Kinderpreise für Veranstalter ohne OTA-Aufschlag (5/20/35/50 €), einheitlich mit Direkt (Benno, 16.12.2026)

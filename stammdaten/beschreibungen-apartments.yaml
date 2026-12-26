@@ -1,0 +1,30 @@
+# Beschreibungstexte Apartments (DE/EN) – Quelle: Benno, 16.12.2026
+# Tippfehler korrigiert ("Bedoom" -> "Bedroom", fehlende Satzpunkte)
+# Größe Maisonette 75 m² bestätigt 16.12.2026
+
+"07 Apartment 1 Zimmer":
+  name_en: Apartment 1-Bedroom
+  de: >-
+    Unser "Apartment 1 Zimmer" erstreckt sich über 65 Quadratmeter und bietet Platz für bis zu 2 Personen
+    und 1 Kind (0-2 Jahre). Es verfügt über ein Schlafzimmer, eine voll ausgestattete Küche mit Herd,
+    Backofen und Spülmaschine sowie ein separates Bad mit Regendusche. Perfekt für ein gemütliches
+    Beisammensein und einen angenehmen Aufenthalt.
+  en: >-
+    Our "Apartment 1-Bedroom" spans 65 square meters and accommodates up to two guests and one child
+    (0-2 years). It features a bedroom, a fully equipped kitchen with a stove, oven, and dishwasher,
+    as well as a separate bathroom with a rain shower. Perfect for a cozy gathering and a comfortable stay.
+
+"08 Apartment 1 Zimmer Maisonette":
+  name_en: Maisonette Apartment 1-Bedroom
+  groesse_m2_im_text: 75   # bestätigt
+  de: >-
+    Unser "Apartment 1 Zimmer Maisonette" erstreckt sich über 75 Quadratmeter und bietet Platz für bis zu
+    vier Personen. Das besondere Highlight ist die charmante Maisonette mit Dachgiebel, die dem Apartment
+    eine loftartige Atmosphäre verleiht. Es verfügt über ein Schlafzimmer, eine voll ausgestattete Küche
+    mit Herd, Backofen und Spülmaschine sowie ein separates Bad mit Regendusche, perfekt für ein
+    gemütliches Beisammensein und einen einzigartigen Aufenthalt.
+  en: >-
+    Our "Maisonette Apartment 1-Bedroom" spans 75 square meters and accommodates up to four guests.
+    The highlight is the charming maisonette with a pitched roof, giving the apartment a loft-like
+    atmosphere. It features a bedroom, a fully equipped kitchen with a stove, oven, and dishwasher,
+    as well as a separate bathroom with a rain shower. Perfect for a cozy gathering and a unique stay.
